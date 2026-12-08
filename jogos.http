@@ -1,0 +1,15 @@
+
+### Cadastrar jogo
+POST http://localhost:8080/api/jogos
+Content-Type: application/json
+
+{
+  "titulo": "God of War Ragnarok",
+  "plataforma": "PlayStation 5",
+  "genero": "Ação e aventura",
+  "anoLancamento": 2022,
+  "zerado": true
+}
+
+### Listar jogos
+GET http://localhost:8080/api/jogos
